@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Shri Radha Krishno Yatri Nibas</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family:'Poppins', sans-serif;
+      background:linear-gradient(135deg,#f4f7ff,#eef2ff);
+      color:#333;
+    }
+    .container{
+      max-width:1100px;
+      margin:auto;
+      padding:40px 20px;
+    }
+    h1{
+      text-align:center;
+      color:#1f3cff;
+      margin-bottom:10px;
+    }
+    p.sub{
+      text-align:center;
+      color:#555;
+      margin-bottom:40px;
+    }
+
+    .contact-box{
+      display:grid;
+      grid-template-columns:1fr 1fr;
+      gap:30px;
+      background:#fff;
+      padding:30px;
+      border-radius:18px;
+      box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    }
+
+    .info h2{
+      margin-top:0;
+      color:#1f3cff;
+    }
+
+    .info p{
+      margin:12px 0;
+      font-size:16px;
+    }
+
+    .info b{
+      color:#000;
+    }
+
+    .form input,.form textarea{
+      width:100%;
+      padding:12px 14px;
+      margin-bottom:14px;
+      border-radius:10px;
+      border:1px solid #ccc;
+      font-size:15px;
+      outline:none;
+    }
+
+    .form input:focus,.form textarea:focus{
+      border-color:#1f3cff;
+      box-shadow:0 0 0 2px rgba(31,60,255,0.15);
+    }
+
+    .form button{
+      width:100%;
+      padding:12px;
+      background:#1f3cff;
+      color:#fff;
+      border:none;
+      border-radius:10px;
+      font-size:16px;
+      cursor:pointer;
+    }
+
+    .form button:hover{
+      background:#162fd1;
+    }
+
+    .map{
+      margin-top:40px;
+      border-radius:18px;
+      overflow:hidden;
+      box-shadow:0 15px 35px rgba(0,0,0,0.08);
+    }
+
+    iframe{
+      width:100%;
+      height:380px;
+      border:0;
+    }
+
+    footer{
+      text-align:center;
+      padding:25px 10px;
+      color:#777;
+      font-size:14px;
+    }
+
+    @media(max-width:768px){
+      .contact-box{
+        grid-template-columns:1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Contact Us</h1>
+  <p class="sub">We are always ready to assist you. Feel free to contact us anytime.</p>
+
+  <div class="contact-box">
+    <div class="info">
+      <h2>Guest House Information</h2>
+      <p><b>Name:</b> Shri Radha Krishno Yatri Nibas</p>
+      <p><b>Address:</b> Kakdwip, Lot No. 8, Gangasagar Road,<br>South 24 Parganas, West Bengal - 743347</p>
+      <p><b>Mobile:</b> +91 75570 69308</p>
+      <p><b>Email:</b> shriradhakrishnoyatrinibas@mail.com</p>
+      <p><b>Service Time:</b> 24 Hours (24 x 7)</p>
+    </div>
+
+    <div class="form">
+      <input type="text" id="name" placeholder="Your Name">
+      <input type="email" id="email" placeholder="Your Email">
+      <input type="text" id="mobile" placeholder="Mobile Number">
+      <textarea rows="5" id="message" placeholder="Write your message"></textarea>
+      <button onclick="sendWhatsApp()">Send Message</button>
+    </div>
+  </div>
+
+  <div class="map">
+    <iframe src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d7404.28436427558!2d88.16834!3d21.8906!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a0255006e3d83c9%3A0xb53e52db2e8e9918!2sShri%20Radha%20Kr%C3%AChno%20yatri%20Nibas!5e0!3m2!1sen!2sin!4v1765735764748!5m2!1sen!2sin" loading="lazy"></iframe>
+  </div>
+</div>
+
+<footer>
+  © 2025 Shri Radha Krishno Yatri Nibas | All Rights Reserved
+</footer>
+
+<script>
+  function sendWhatsApp(){
+    var name = document.getElementById('name').value;
+    var email = document.getElementById('email').value;
+    var mobile = document.getElementById('mobile').value;
+    var message = document.getElementById('message').value;
+
+    var text = `Hello Shri Radha Krishno Yatri Nibas,%0A%0AName: ${name}%0AEmail: ${email}%0AMobile: ${mobile}%0AMessage: ${message}`;
+
+    var phone = '917557069308';
+    window.open(`https://wa.me/${phone}?text=${text}`, '_blank');
+  }
+</script>
+
+</body>
+</html>
+
